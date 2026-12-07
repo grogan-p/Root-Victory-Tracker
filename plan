@@ -11,6 +11,7 @@
 11. Unique password per group - Done
 12. Unique name if most wins - Done
 13. Icon for each name (profile picture)
-14. Push to github every time a win is added (github actions?)
-15. Custom group creation
-16. Other stats (must track)
+14. Push to github every time a win is added (github actions?) 
+15. Migrate server off of Render
+16. Custom group creation
+17. Other stats (must track)

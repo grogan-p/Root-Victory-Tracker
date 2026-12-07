@@ -54,13 +54,15 @@
     
     "Group 2" : {
         "Ben" : [
-            "RATS"
+            "RATS",
+            "LIZARDS"
         ],
         "Zoe" : [
             "WOODLAND"
         ],
         "Patrick" : [
-            "FROGS"
+            "FROGS",
+            "BATS"
                       
 
         ],
